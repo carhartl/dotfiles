@@ -170,13 +170,7 @@
       "code_actions_on_format": {
         "source.fixAll.ruff": true
       },
-      "language_servers": [
-        // Disable basedpyright and enable ty, and otherwise
-        // use the default configuration.
-        "ty",
-        "!basedpyright",
-        "..."
-      ]
+      "language_servers": ["ty", "ruff"]
     },
     "Shell Script": {
       "formatter": {
@@ -381,12 +375,6 @@
         "experimentalFeatures": {
           "prefillRequiredFields": true
         }
-      }
-    },
-    "ty": {
-      "binary": {
-        "arguments": ["server"],
-        "path": "/opt/homebrew/bin/ty"
       }
     }
   },
