@@ -27,13 +27,6 @@
     "show_turn_stats": true
   },
   "agent_servers": {
-    "codex-acp": {
-      "default_config_options": {
-        "model": "gpt-5.3-codex",
-        "reasoning_effort": "high"
-      },
-      "type": "registry"
-    },
     "pi-acp": {
       "type": "registry"
     }
