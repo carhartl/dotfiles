@@ -12,6 +12,10 @@ config() {
 config checkout
 config submodule update --init --recursive
 config config status.showUntrackedFiles no
+# A bare clone has no fetch refspec, so origin/main would never exist
+config config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+config fetch
+config branch --set-upstream-to=origin/main main
 
 # Install Homebrew when necessary
 if test ! "$(which brew)"; then
