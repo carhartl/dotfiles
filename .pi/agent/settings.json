@@ -12,7 +12,8 @@
     "npm:pi-web-access@0.45.0"
   ],
   "theme": "hyper",
-  "hideThinkingBlock": false,
+  "quietStartup": "header",
+  "hideThinkingBlock": true,
   "steeringMode": "all",
   "followUpMode": "all",
   "collapseChangelog": true,
