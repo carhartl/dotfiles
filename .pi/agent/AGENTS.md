@@ -18,3 +18,8 @@
 - Do not remove or rewrite existing comments unless your change makes them wrong.
 - On an interface, trait, abstract type or header, document only the contract that every implementation must honour. Put details and assumptions specific to one implementation on that implementation.
 - Do not extract a helper method that is called only once; inline it.
+
+# Commits
+
+- Before committing, compare the message with the staged diff. Every claim in the message must be true for that diff.
+- After amending, squashing or folding a fixup into a commit, reread its message against the final diff and rewrite whatever no longer holds.
