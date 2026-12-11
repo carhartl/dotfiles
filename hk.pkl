@@ -10,7 +10,7 @@ steps {
   ["shellcheck"] = Builtins.shellcheck
   ["shfmt"] = (Builtins.shfmt) {
     match_any =
-      List(new Config.FileSelector {
+      List(new FileSelector {
         glob =
           List(
             "bin/*",
