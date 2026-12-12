@@ -9,7 +9,7 @@ brew "pi-coding-agent"
 brew "cosign"
 brew "crane"
 brew "ctop"
-brew "curl" # More recent than the one that comes with macOS Monterey!
+brew "curl" # More recent than the one that comes with macOS!
 brew "dive"
 brew "dstp"
 brew "fd"
