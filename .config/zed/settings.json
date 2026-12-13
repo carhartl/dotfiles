@@ -17,7 +17,7 @@
       "model": "gpt-6.2-sol",
       "provider": "copilot_chat"
     },
-    "default_profile": "ask",
+    "default_profile": "write",
     "dock": "left",
     "expand_edit_card": false,
     "expand_terminal_card": false,
