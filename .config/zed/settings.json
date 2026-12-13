@@ -12,7 +12,9 @@
   },
   "agent": {
     "default_model": {
-      "model": "gpt-5.3-codex",
+      "effort": "high",
+      "enable_thinking": true,
+      "model": "gpt-6.2-sol",
       "provider": "copilot_chat"
     },
     "default_profile": "ask",
