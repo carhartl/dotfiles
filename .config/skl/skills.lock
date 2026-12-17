@@ -11,6 +11,11 @@ source = "mkanat/skills"
 commit = "1e5ae48567adb6c22e1039ce52884b33c18ca96a"
 subdir = "skills/cleanup"
 
+[skills.ensemble-review]
+source = "mattwynne/skills"
+commit = "a52d79664d7e19c6386d97c395e583047e968f84"
+subdir = "skills/ensemble-review"
+
 [skills.find-skills]
 source = "vercel-labs/skills"
 commit = "92a9a34ac3bf88e695e468b90c7bf32f163d32c8"
