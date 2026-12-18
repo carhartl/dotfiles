@@ -23,3 +23,11 @@
 
 - Before committing, compare the message with the staged diff. Every claim in the message must be true for that diff.
 - After amending, squashing or folding a fixup into a commit, reread its message against the final diff and rewrite whatever no longer holds.
+
+# Pull requests
+
+- Create pull requests as drafts unless told otherwise.
+- For a PR with a single commit, use the commit subject as the PR title and the commit body as the PR body.
+- If the repository has a PR template, append it after the PR body text. Leave the template as it is, except for adding an issue link that I give you.
+- Do not hard-wrap PR bodies. When copying a commit body, join the wrapped lines of each paragraph and list item into one line.
+- The PR title and body must be true for the full PR diff. After pushing to an open PR, reread them and rewrite whatever no longer holds.
