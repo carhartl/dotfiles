@@ -33,5 +33,11 @@ brew bundle --global
 # Install tools managed via mise
 mise install
 
+# Sandbox for Pi
+nono pull nolabs-ai/pi
+
+# Agent skills
+skl sync
+
 # Set up macOS
 sudo ./bin/macos
