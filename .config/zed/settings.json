@@ -196,6 +196,11 @@
         "allowed": true,
         "plugins": ["@prettier/plugin-xml"]
       }
+    },
+    "YAML": {
+      "prettier": {
+        "allowed": true
+      }
     }
   },
   "lsp": {
